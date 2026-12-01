@@ -273,6 +273,10 @@
     border-top: 0;
   }
 
+  .marble-passage-artist {
+    font-size: 130%;
+  }
+
   .marble-passage-index > p {
     margin-top: auto;
     color: rgba(52, 49, 44, 0.4);

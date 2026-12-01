@@ -16,7 +16,7 @@ export default function LandscapeIndex({ activeArtworkId }) {
       </MotionLink>)}
 
       <MotionLink className="landscape-index-artist" to="/artist" kind="portal">
-        <span>THE ARTIST</span>
+        <strong>THE ARTIST</strong>
       </MotionLink>
 
       <div className="landscape-index-status" aria-live="polite">

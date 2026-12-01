@@ -87,6 +87,9 @@ body:has(.landscape-homepage) .skip-link:focus { background: #292925; color: #f2
 .landscape-index > a strong { color: rgba(45, 44, 40, 0.72); font: 15px/1.25 var(--font-sans); }
 .landscape-index > a em { color: rgba(45, 44, 40, 0.55); font-style: normal; }
 .landscape-index > a small { color: var(--landscape-faint); font: inherit; }
+@media (min-width: 801px) {
+  .landscape-index > a + a { margin-top: 10px; }
+}
 .landscape-index > a:hover,
 .landscape-index > a:focus-visible { color: var(--landscape-ink); transform: translateX(3px); }
 .landscape-index > a:focus-visible { outline: 1px solid rgba(45, 44, 40, 0.62); outline-offset: 6px; }

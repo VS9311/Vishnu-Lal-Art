@@ -139,7 +139,7 @@ export default function DesktopMarblePassage({ series, artworks, restoreArtworkI
         </div>
         <MotionLink className="marble-passage-return" to="/" kind="portal">RETURN TO HOME</MotionLink>
         {nextSeries && <MotionLink className="marble-passage-return marble-passage-next" to={`/${nextSeries.id}`} kind="portal">NEXT SERIES →</MotionLink>}
-        <MotionLink className="marble-passage-return" to="/artist" kind="portal">THE ARTIST</MotionLink>
+        <MotionLink className="marble-passage-return marble-passage-artist" to="/artist" kind="portal">THE ARTIST</MotionLink>
         <p>VERTICAL SCROLL<br />MOVES THROUGH THE PASSAGE</p>
       </aside>
 
