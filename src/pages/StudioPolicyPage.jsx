@@ -4,12 +4,13 @@ import './StudioPolicyPage.css';
 
 const studio = {
   name: 'Vishnu Lal Studio',
-  operator: 'Vishnu Lal',
+  operator: 'VISHNULAL MUKUNDALAL',
+  gstin: '32BSKPM5070K1ZJ',
   email: 'studio@vishnulalartist.com',
   phone: '+91 91884 37736',
   address: [
-    'TC 23/3176, House No. A-39, Top Floor',
-    'V. J. Lane, Lal Pura, A-39',
+    'TC23/3176, VJ Lane, Vellayambalam',
+    'Near Signature Concepts',
     'Thiruvananthapuram, Kerala 695010',
     'India',
   ],
@@ -18,13 +19,16 @@ const studio = {
 const pages = {
   contact: {
     eyebrow: 'Studio information',
+    lastUpdated: '3 DECEMBER 2026',
     title: 'Contact / Access',
     intro: 'For artwork, order, delivery, return, or private-access enquiries, contact the studio directly.',
     sections: [
       {
         title: 'The studio',
         content: <>
-          <p>{studio.name} is operated by {studio.operator} as an individual artist studio in Kerala, India.</p>
+          <p>{studio.name} is the trade name of {studio.operator}, a sole proprietor in Kerala, India.</p>
+          <p>GSTIN {studio.gstin}</p>
+          <p>Registered principal place of business</p>
           <address>{studio.address.map((line) => <span key={line}>{line}</span>)}</address>
         </>,
       },
@@ -37,8 +41,8 @@ const pages = {
         </>,
       },
       {
-        title: 'Order support',
-        content: <p>Please include the artwork identifier and, for an existing order, the payment or order reference. The studio will reply by email with the relevant next steps.</p>,
+        title: 'Customer support and complaints',
+        content: <><p>Vishnu Lal Studio handles customer support and complaints directly. Please contact the studio using the email address or phone number above.</p><p>Please include the artwork identifier and, for an existing order, the payment or order reference. The studio will reply by email with the relevant next steps.</p></>,
       },
     ],
   },
@@ -75,6 +79,7 @@ const pages = {
   },
   terms: {
     eyebrow: 'Website policy',
+    lastUpdated: '3 DECEMBER 2026',
     title: 'Terms & Conditions',
     intro: 'These terms apply to use of this website and to orders placed with Vishnu Lal Studio.',
     sections: [
@@ -88,7 +93,7 @@ const pages = {
       },
       {
         title: 'Price, payment and title',
-        content: <><p>The artwork price and currency stated in the confirmed order apply. Unless expressly included in the artwork record, checkout, invoice, or signed acquisition agreement, the artwork price excludes international shipping, framing, insurance, import duties, customs-clearance costs, foreign VAT, GST or sales tax, brokerage, handling, and other destination charges. The purchaser is responsible for destination-country duties, taxes, and local customs charges unless the Studio expressly agrees otherwise.</p><p>Legal title to the physical artwork transfers only after cleared payment has been received in full and any stated conditions of sale have been satisfied. A reserved or held artwork remains owned by the artist until then. Transfer of title is separate from copyright and from the allocation of transit risk in the Shipping &amp; Delivery Policy.</p></>,
+        content: <><p>Displayed artwork prices include applicable Indian GST. The artwork price and currency stated in the confirmed order apply, and the invoice will identify the applicable tax treatment for that sale. Unless expressly included in the artwork record, checkout, invoice, or signed acquisition agreement, the artwork price excludes international shipping, framing, insurance, import duties, customs-clearance costs, destination-country VAT, GST or sales tax, brokerage, handling, and other destination charges. The purchaser is responsible for destination-country duties, taxes, and local customs charges unless the Studio expressly agrees otherwise.</p><p>Legal title to the physical artwork transfers only after cleared payment has been received in full and any stated conditions of sale have been satisfied. A reserved or held artwork remains owned by the artist until then. Transfer of title is separate from copyright and from the allocation of transit risk in the Shipping &amp; Delivery Policy.</p></>,
       },
       {
         title: 'Physical ownership and intellectual property',
@@ -214,7 +219,7 @@ export default function StudioPolicyPage({ page }) {
         <p className="studio-policy-eyebrow">{policy.eyebrow}</p>
         <h1>{policy.title}</h1>
         <p className="studio-policy-intro">{policy.intro}</p>
-        <p className="studio-policy-date">LAST UPDATED · 11 NOVEMBER 2026</p>
+        <p className="studio-policy-date">LAST UPDATED · {policy.lastUpdated || '11 NOVEMBER 2026'}</p>
       </header>
 
       <div className="studio-policy-sections">
