@@ -22,7 +22,7 @@ export default function LandscapeRecordPanel({ artwork, isOpen, position, total,
         <span lang={artwork.id.toUpperCase().startsWith('THUNDU-') ? 'ml' : undefined}>{formatArtworkDisplayId(artwork.id)}</span>
         <strong>{series?.label}</strong>
       </div>
-      <p className="landscape-record-price">{artwork.status === 'soldOut' ? 'SOLD OUT' : `${formatCataloguePrice(artwork.priceUsd || getCataloguePrice(artwork.id))} USD`}</p>
+      <p className="landscape-record-price">{artwork.status === 'soldOut' ? 'Currently unavailable' : `${formatCataloguePrice(artwork.priceUsd || getCataloguePrice(artwork.id))} USD`}</p>
       <p className="landscape-record-position">SELECTED OBJECT {String(position).padStart(2, '0')} / {String(total).padStart(2, '0')}</p>
       <div className="landscape-record-actions">
         <MotionLink to={`/artwork/${artwork.id}`} kind="focus" state={{ fromLandscape: true }} onClick={onOpenRecord}>

@@ -118,7 +118,7 @@ function MarbleArtworkRecord({ id }) {
         {!mobile && <>{backLink}{artworkHeading}</>}
         <div className="marble-commerce-summary">
           {!unavailable && <div>{!mobile && <span>PRICE</span>}<strong className="marble-price">{formattedPrice}</strong></div>}
-          {unavailable && <div className="marble-commerce-status"><strong>SOLD OUT</strong></div>}
+          {unavailable && <div className="marble-commerce-status"><strong>Currently unavailable</strong></div>}
         </div>
         {!mobile && <ArtworkSpecifications record={record} />}
         <div className="marble-acquisition"><button onClick={(event) => {
