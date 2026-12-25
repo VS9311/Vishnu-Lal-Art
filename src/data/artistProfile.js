@@ -46,5 +46,6 @@ export const artistProfile = {
     },
   ],
   film: 'https://player.mediadelivery.net/embed/680285/209a8207-9d03-4463-b035-39cdcb7bd82a?autoplay=true&loop=true&muted=true&preload=true&responsive=true',
+  awardsNote: 'As a personal choice, I decline awards, prizes and institutional honours, and I would be grateful if neither I nor my work were put forward for them.',
   email: 'studio@vishnulalartist.com',
 };
